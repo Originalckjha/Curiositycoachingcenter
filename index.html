@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Curiosity Coaching Center | Question, Learn, Grow, Transform</title>
+    <style>
+        /* Curiosity Coaching Center - Branding & Design System */
+        :root {
+            --primary-teal: #00a896;
+            --primary-blue: #05668d;
+            --gradient: linear-gradient(135deg, #00a896 0%, #028090 50%, #05668d 100%);
+            --text-main: #1e293b;
+            --text-muted: #64748b;
+            --bg-light: #f8fafc;
+            --white: #ffffff;
+            --transition: all 0.3s ease;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+        }
+
+        body {
+            background-color: var(--bg-light);
+            color: var(--text-main);
+            line-height: 1.6;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 1.5rem;
+        }
+
+        /* Header & Navigation */
+        header {
+            background: var(--white);
+            box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+            padding: 0.75rem 0;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo-container img {
+            height: 60px;
+            display: block;
+        }
+
+        .nav-links {
+            display: flex;
+            list-style: none;
+            gap: 2rem;
+        }
+
+        .nav-links a {
+            text-decoration: none;
+            color: var(--text-main);
+            font-weight: 600;
+            font-size: 0.95rem;
+            transition: var(--transition);
+        }
+
+        .nav-links a:hover {
+            color: var(--primary-teal);
+        }
+
+        /* Hero Section */
+        .hero {
+            background: var(--gradient);
+            color: var(--white);
+            padding: 6rem 0;
+            text-align: center;
+            clip-path: polygon(0 0, 100% 0, 100% 90%, 0% 100%);
+        }
+
+        .hero h1 {
+            font-size: 3.5rem;
+            margin-bottom: 1rem;
+            letter-spacing: -1px;
+            font-weight: 800;
+        }
+
+        .hero .tagline {
+            font-size: 1.25rem;
+            letter-spacing: 4px;
+            text-transform: uppercase;
+            margin-bottom: 2rem;
+            opacity: 0.9;
+        }
+
+        .hero .mission {
+            max-width: 800px;
+            margin: 0 auto 3rem;
+            font-size: 1.2rem;
+            opacity: 0.85;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 0.8rem 2.5rem;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: bold;
+            transition: var(--transition);
+            cursor: pointer;
+        }
+
+        .btn-white {
+            background: var(--white);
+            color: var(--primary-blue);
+        }
+
+        .btn-white:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 10px 20px rgba(0,0,0,0.15);
+        }
+
+        /* Philosophy & Approach Section */
+        .section {
+            padding: 5rem 0;
+        }
+
+        .section-title {
+            text-align: center;
+            font-size: 2.5rem;
+            margin-bottom: 3.5rem;
+            color: var(--primary-blue);
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2.5rem;
+        }
+
+        .card {
+            background: var(--white);
+            padding: 2.5rem;
+            border-radius: 15px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.02);
+            border: 1px solid #edf2f7;
+            transition: var(--transition);
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1);
+        }
+
+        .card h3 {
+            color: var(--primary-teal);
+            margin-bottom: 1rem;
+            font-size: 1.5rem;
+        }
+
+        .card p {
+            color: var(--text-muted);
+        }
+
+        /* Footer */
+        footer {
+            background: #1e293b;
+            color: #94a3b8;
+            padding: 4rem 0 2rem;
+            text-align: center;
+        }
+
+        .footer-brand h2 {
+            color: var(--white);
+            margin-bottom: 1rem;
+        }
+
+        .footer-links {
+            margin: 2rem 0;
+        }
+
+        .footer-links a {
+            color: #94a3b8;
+            text-decoration: none;
+            margin: 0 1rem;
+        }
+
+        .footer-links a:hover {
+            color: var(--white);
+        }
+
+        .copyright {
+            border-top: 1px solid #334155;
+            padding-top: 2rem;
+            font-size: 0.9rem;
+        }
+
+        /* Responsive Adjustments */
+        @media (max-width: 768px) {
+            .hero h1 { font-size: 2.5rem; }
+            .nav-links { display: none; }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <nav class="container">
+            <div class="logo-container">
+                <img src="SAVE_20260506_082613.jpg" alt="Curiosity Coaching Center Logo">
+            </div>
+            <ul class="nav-links">
+                <li><a href="#philosophy">Philosophy</a></li>
+                <li><a href="#curriculum">Curriculum</a></li>
+                <li><a href="https://ckworks.xyz">ckworks.xyz</a></li>
+                <li><a href="#enroll" class="btn" style="background: var(--primary-teal); color: white; padding: 0.5rem 1.5rem;">Contact Us</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="container">
+                <h1>Curiosity Coaching Center</h1>
+                <p class="tagline">Question | Learn | Grow | Transform</p>
+                <p class="mission">
+                    Empowering students in Mangolpuri to move beyond rote learning toward logical derivation and academic excellence.
+                </p>
+                <a href="#curriculum" class="btn btn-white">Explore Programs</a>
+            </div>
+        </section>
+
+        <section id="philosophy" class="section container">
+            <h2 class="section-title">Our Academic Systems</h2>
+            <div class="grid">
+                <div class="card">
+                    <h3>Logical Derivation</h3>
+                    <p>Instead of memorizing formulas, we teach students the architectural "why" behind concepts in CBSE Science and Mathematics.</p>
+                </div>
+                <div class="card">
+                    <h3>Systems Thinking</h3>
+                    <p>We treat education as a modular system, helping students connect different subjects to solve complex problems.</p>
+                </div>
+                <div class="card">
+                    <h3>High-Probability Prep</h3>
+                    <p>Analysis of decade-long question patterns to provide students with high-yield mock tests and focused syllabus coverage.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="curriculum" class="section" style="background: #f1f5f9;">
+            <div class="container">
+                <h2 class="section-title">Core Disciplines</h2>
+                <div class="grid">
+                    <div class="card" style="text-align: center;">
+                        <h3>Science</h3>
+                        <p>Physics, Chemistry, and Biology with a focus on first principles.</p>
+                    </div>
+                    <div class="card" style="text-align: center;">
+                        <h3>Mathematics</h3>
+                        <p>Bridging the gap between theory and logical application.</p>
+                    </div>
+                    <div class="card" style="text-align: center;">
+                        <h3>Economics</h3>
+                        <p>Understanding market systems and theoretical models.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-brand">
+                <h2>Curiosity Coaching Center</h2>
+                <p>Mangolpuri, Delhi, India</p>
+            </div>
+            <div class="footer-links">
+                <a href="#philosophy">Philosophy</a>
+                <a href="https://ckworks.xyz">ckworks Portal</a>
+                <a href="mailto:contact@ckworks.xyz">Support</a>
+            </div>
+            <div class="copyright">
+                <p>&copy; 2026 Curiosity Coaching Center. An initiative of the ckworks ecosystem.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Smooth Scrolling Logic
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth'
+                    });
+                }
+            });
+        });
+
+        // Initialize Branding Context
+        console.log("Curiosity Coaching Center Portal: Systems Online.");
+    </script>
+</body>
+</html>
